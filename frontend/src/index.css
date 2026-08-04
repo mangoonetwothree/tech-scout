@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f8fafc; color: #0f172a; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #c7d2fe; }
+
+.prose-techscout { color: #334155; font-size: .95rem; line-height: 1.8; }
+.prose-techscout h1 { margin: 0 0 1.5rem; color: #0f172a; font-size: 1.875rem; line-height: 1.2; }
+.prose-techscout h2 { margin: 2rem 0 .75rem; padding-bottom: .5rem; border-bottom: 1px solid #e2e8f0; color: #0f172a; font-size: 1.25rem; }
+.prose-techscout h3 { margin: 1.5rem 0 .5rem; color: #0f172a; font-size: 1.05rem; }
+.prose-techscout p, .prose-techscout ul, .prose-techscout ol { margin: .75rem 0; }
+.prose-techscout ul, .prose-techscout ol { padding-left: 1.5rem; }
+.prose-techscout li { margin: .25rem 0; }
+.prose-techscout a { color: #4f46e5; font-weight: 600; text-decoration: none; }
+.prose-techscout a:hover { text-decoration: underline; }
+.prose-techscout table { display: block; width: 100%; overflow-x: auto; margin: 1.5rem 0; border-collapse: collapse; }
+.prose-techscout th, .prose-techscout td { min-width: 130px; border: 1px solid #e2e8f0; padding: .65rem .75rem; text-align: left; }
+.prose-techscout th { background: #f8fafc; color: #0f172a; }
+.prose-techscout blockquote { margin: 1rem 0; border-left: 3px solid #a5b4fc; background: #f8fafc; padding: .75rem 1rem; }
+.prose-techscout code { border-radius: .3rem; background: #f1f5f9; padding: .15rem .35rem; font-size: .875em; }
